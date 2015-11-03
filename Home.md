@@ -1,3 +1,3 @@
 Welcome to the moose wiki!
 
-# [[Information for developers]]
+1. [[Information for developers]]
