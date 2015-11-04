@@ -1,2 +1,1 @@
-1. [[Install]]
-2. [[Information for developers]]
+1. [[How to install]]
