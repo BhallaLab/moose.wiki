@@ -1,0 +1,37 @@
+# For quick install
+
+## Linux 
+
+We recommend to use package managers to install packages from our repositories.
+
+### Ubuntu/Debian (deb packages)
+
+Open the terminal, and execute the following commands:
+
+    $ sudo -E add-apt-repository ppa:bhallalab/moose
+    $ sudo apt-get update
+    $ sudo apt-get install moose-python moose-gui
+
+Optinally,
+    $ sudo apt-get install moogli
+
+Package `moogli` is 3-d viewer of neuronal model. It is needed to run some demo
+and examples. If you just need the python interface, package `moose-python` is
+sufficient.
+
+To launch, moose GUI, 
+
+    $ moosegui
+
+
+### Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (rpm packages)
+    
+See the instructions on Open Build Service page
+[here](https://software.opensuse.org/download.html?project=home:moose&package=moose). 
+Package `moogli` may not be available on many of these distribution for unavailability 
+of its dependencies (list of which is huge). 
+
+Package `moose-python` and `moose-gui` is available everywhere. 
+
+    $ sudo yum install moose-python moose-gui
+
