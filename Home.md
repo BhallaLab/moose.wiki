@@ -1,1 +1,1 @@
-1. [[How to install]]
+1. [[How to install|install]]
