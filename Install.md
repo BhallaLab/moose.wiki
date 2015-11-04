@@ -1,7 +1,7 @@
 ## Linux 
 
-We recommend that you use package managers to install MOOSE. For package
-managers also install required dependencies. Nonetheless, you can also
+We recommend that you use package manager to install MOOSE. Package
+managers install required dependencies as well. Nonetheless, you can also
 [[download]] packages.
 
 ### Ubuntu/Debian (deb packages)
