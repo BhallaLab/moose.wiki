@@ -1,8 +1,6 @@
-# For quick install
-
 ## Linux 
 
-We recommend to use package managers to install packages from our repositories.
+We recommend that you use package managers to install MOOSE for package managers also install dependencies. Nonetheless, you can also [[download]] packages.
 
 ### Ubuntu/Debian (deb packages)
 
@@ -34,4 +32,20 @@ of its dependencies (list of which is huge).
 Package `moose-python` and `moose-gui` is available everywhere. 
 
     $ sudo yum install moose-python moose-gui
+
+### MaCOS (10.9, 10.0, and 10.11)
+
+MOOSE is available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
+
+#### Using brew 
+
+Status: *Not available in homebrew-science*. Check the status of [pull request](https://github.com/Homebrew/homebrew-science/pull/2958).
+
+    $ brew install moose 
+
+#### Using macports
+
+Status: *Not available in macports*. See the status of [ticket 49556)[https://trac.macports.org/ticket/49557].
+
+    $ sudo port install moose
 
