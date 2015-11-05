@@ -31,6 +31,10 @@ If you forget `--recursive` option, below is what you should do:
     $ cd moose
     $ git submodule init
     $ git submodule update
+               or
+    $ git clone https://github.com/BhallaLab/moose
+    $ cd moose
+    $ ./update-repository
 
 ## Not using git
 
