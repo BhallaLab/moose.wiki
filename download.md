@@ -1,17 +1,20 @@
 ## Debian package
 
-| OS               | Architecture   | Package urls |
-|------------------|----------------|--------------------------------------------------------|
-| Ubuntu - 12.04 | 64bit |[moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb), [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb) |
-| Ubuntu - 12.04   | 32bit          | [moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb) [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb) |
-| Ubuntu - 14.04 | 64bit |[moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_amd64.deb), [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.04.1_amd64.deb) |
-| Ubuntu - 14.04   | 32bit          | [moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_i386.deb) [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.04.1_i386.deb) |
-| Ubuntu - 15.04 | 64bit |[moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.04.1_amd64.deb), [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.04.1_amd64.deb) |
-| Ubuntu - 15.04   | 32bit          | [moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.04.1_i386.deb) [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.04.1_i386.deb) |
-| Ubuntu - 15.10 | 64bit |[moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_amd64.deb), [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.10.1_amd64.deb) |
-| Ubuntu - 15.10   | 32bit          | [moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_i386.deb) [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.10.1_i386.deb) |
-| Ubuntu - 16.04 | 64bit |[moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_amd64.deb), [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu16.04.1_amd64.deb) |
-| Ubuntu - 16.04   | 32bit          | [moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_i386.deb) [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu16.04.1_i386.deb) |
+| OS               | Architecture   | moose-python | moose-gui | moogli |
+|------------------|----------------|--------------|-----------|--------|
+| Ubuntu - 12.04 | 64bit |[link](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb) | NA |
+| Ubuntu - 12.04   | 32bit          | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb) | NA |
+| Ubuntu - 14.04 | 64bit |[link](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_amd64.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.04.1_amd64.deb) | NA |
+| Ubuntu - 14.04   | 32bit          | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_i386.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.04.1_i386.deb) | NA |
+| Ubuntu - 15.04 | 64bit |[link](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.04.1_amd64.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.04.1_amd64.deb) | NA |
+| Ubuntu - 15.04   | 32bit          | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.04.1_i386.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.04.1_i386.deb) | NA |
+| Ubuntu - 15.10 | 64bit |[link](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_amd64.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.10.1_amd64.deb) | NA |
+| Ubuntu - 15.10   | 32bit          | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_i386.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.10.1_i386.deb) | NA |
+| Ubuntu - 16.04 | 64bit |[link](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_amd64.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu16.04.1_amd64.deb) | NA |
+| Ubuntu - 16.04   | 32bit          | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_i386.deb) | [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu16.04.1_i386.deb) | NA |
+
+
+
 
 
 ## RPM Packages
