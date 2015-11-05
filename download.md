@@ -1,12 +1,8 @@
-# Packages
+## Debian package
 
-## For debian package
+| Ubuntu | 12.04 | [moose-python](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb) [moose-gui](https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-gui_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb) |
 
-Our PPA (Personal Package Archive) is *ppa:bhallalab/moose* [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose) can be added to package manager. Following [these instructions](http://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them). In short, 
 
-    $ sudo add-apt-repository ppa:bhallalab/moose
-    $ sudo apt-get update
-    $ sudo apt-get install moose-gui moogli
 
 ## RPM Packages
 
