@@ -50,12 +50,7 @@
 
 ## RPM Packages
 
-RPM packages are built for Fedora, CentOS, RHEL, SLE, Scientific Linux, openSUSE.
-You can browse and download packages from [this repository](http://download.opensuse.org/repositories/home:/moose/). Or better, add the repository information to your package manager and use 
-    
-    $ sudo yum install moose-gui moose-python
-
-NOTICE: *moogli is not available on most of these distributions*.
+Visit [this site](http://download.opensuse.org/repositories/home:/moose/) to download the packages for `moose-python` and `moose-gui`. For some distributions (Fedora 20, 21, and 22), you can download `moogli` as well.
 
 # Source code
 
