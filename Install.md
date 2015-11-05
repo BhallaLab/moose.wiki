@@ -38,11 +38,16 @@ Once the repository is added to `yum` package manager, you can install `moose-py
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-MOOSE is available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
+Download [dmg installer](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2-beta.1/moose-3.0.2.dmg). 
+
+
+MOOSE will be available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
+NOTE: _We are in process of making moose available via macports and homebrew._ 
 
 #### Using brew 
 
 Status: *Not available yet in homebrew-science*. Check the status of [pull request](https://github.com/Homebrew/homebrew-science/pull/2958).
+
 
     $ brew install moose 
 
@@ -51,4 +56,3 @@ Status: *Not available yet in homebrew-science*. Check the status of [pull reque
 Status: *Not available yet in macports*. See the status of [ticket 49556)[https://trac.macports.org/ticket/49557].
 
     $ sudo port install moose
-
