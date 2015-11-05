@@ -82,7 +82,7 @@ downloadable zip file.
 You need to go to the submodule repositories (these are
 [moose-core](https://github.com/BhallaLab/moose-core),
 [moose-gui](https://github.com/BhallaLab/moose-gui),
-[moose-examples](https://github.com/moose-examples), and
+[moose-examples](https://github.com/BhallaLab/moose-examples), and
 [moogli](https://github.com/aviralg/moogli) and download the zip file from
 there. Each of them have their own installation script.
 
