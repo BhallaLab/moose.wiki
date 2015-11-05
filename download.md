@@ -1,9 +1,21 @@
 # Packages
 
-Operating Sysmte | Version  | Architecture | Dowload link |
------------------|----------|--------------|--------------|
-Ubuntu           | 12.04, Precise | 
+## For debian package
 
+Our PPA (Personal Package Archive) is *ppa:bhallalab/moose* [url](https://launchpad.net/~bhallalab/+archive/ubuntu/moose) can be added to package manager. Following [these instructions](http://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them). In short, 
+
+    $ sudo add-apt-repository ppa:bhallalab/moose
+    $ sudo apt-get update
+    $ sudo apt-get install moose-gui moogli
+
+## RPM Packages
+
+RPM packages are built for Fedora, CentOS, RHEL, SLE, Scientific Linux, openSUSE.
+You can browse and download packages from [this repository](http://download.opensuse.org/repositories/home:/moose/). Or better, add the repository information to your package manager and use 
+    
+    $ sudo yum install moose-gui moose-python
+
+NOTICE: *moogli is not available on most of these distributions*.
 
 # Source code
 
