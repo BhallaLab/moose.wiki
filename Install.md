@@ -16,10 +16,12 @@ Optinally,
 
     $ sudo apt-get install moogli
 
-Package `moogli` is 3-d viewer of neuronal model. It is needed to run some demo
-and examples which involves 3-d display of neuronal morphology. If you just need the python interface, package `moose-python` and `moose-gui` are sufficient.
+Package `moogli` is 3-D viewer of neuronal morphology during simulation It is
+needed to run some demo and examples which involves 3-d display of neuronal
+morphology. If you just need the python interface, package `moose-python` and
+`moose-gui` are sufficient.
 
-To launch, GUI frontend for simulating chemical kinetics:
+To launch, GUI front-end for simulating chemical kinetics:
 
     $ moosegui
 
@@ -29,11 +31,11 @@ To launch, GUI frontend for simulating chemical kinetics:
 See the instructions on Open Build Service page
 [here](https://software.opensuse.org/download.html?project=home:moose&package=moose) on how to add repository to your package manager. Package `moogli` may not be available on many of these distributions for unavailability of its dependencies (list of which is huge). 
 
-Package `moose-python` and `moose-gui` is available everywhere. Once the repository is added to `yum` package manager:
+Once the repository is added to `yum` package manager, you can install `moose-python` and `moose-gui` package using `yum`.
 
     $ sudo yum install moose-python moose-gui
 
-### MaCOS (10.9, 10.0, and 10.11)
+### MacOSX (10.9, 10.0, and 10.11)
 
 MOOSE is available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
 
