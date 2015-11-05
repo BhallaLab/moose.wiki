@@ -1,3 +1,3 @@
 - [[Home]]
-- [[Download]]
-- [[Install]]
+- [[Downloads|Download]]
+- [[Installation|Install]]
