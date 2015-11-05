@@ -14,10 +14,16 @@
 | Ubuntu - 16.04   | 32 bit         | [3.0.2-12][python-16.04-32] | [3.0.2-12][gui-16.04-32] | [0.5.0-3][moogli-16.04-32] |
 
 
-[pyhton-12.04-64]: "https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb"
-[pyhton-12.04-32]: "https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb"
-
-
+[python-12.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_amd64.deb
+[python-12.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb
+[python-14.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_amd64.deb
+[python-14.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_i386.deb
+[python-14.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.10.1_amd64.deb
+[python-14.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.10.1_i386.deb
+[python-15.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_amd64.deb
+[python-15.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_i386.deb
+[python-16.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_amd64.deb
+[python-16.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+build/8263492/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_i386.deb
 
 
 ## RPM Packages
