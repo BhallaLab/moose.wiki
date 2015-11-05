@@ -13,25 +13,23 @@ Open the terminal, and execute the following commands:
     $ sudo apt-get install moose-python moose-gui
 
 Optinally,
+
     $ sudo apt-get install moogli
 
 Package `moogli` is 3-d viewer of neuronal model. It is needed to run some demo
-and examples. If you just need the python interface, package `moose-python` is
-sufficient.
+and examples which involves 3-d display of neuronal morphology. If you just need the python interface, package `moose-python` and `moose-gui` are sufficient.
 
-To launch, moose GUI, 
+To launch, GUI frontend for simulating chemical kinetics:
 
     $ moosegui
 
 
-### Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (rpm packages)
+### Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (RPM packages)
     
 See the instructions on Open Build Service page
-[here](https://software.opensuse.org/download.html?project=home:moose&package=moose). 
-Package `moogli` may not be available on many of these distribution for unavailability 
-of its dependencies (list of which is huge). 
+[here](https://software.opensuse.org/download.html?project=home:moose&package=moose) on how to add repository to your package manager. Package `moogli` may not be available on many of these distributions for unavailability of its dependencies (list of which is huge). 
 
-Package `moose-python` and `moose-gui` is available everywhere. 
+Package `moose-python` and `moose-gui` is available everywhere. Once the repository is added to `yum` package manager:
 
     $ sudo yum install moose-python moose-gui
 
@@ -41,13 +39,13 @@ MOOSE is available via [homebrew](https://brew.sh) and [macports](https://www.ma
 
 #### Using brew 
 
-Status: *Not available in homebrew-science*. Check the status of [pull request](https://github.com/Homebrew/homebrew-science/pull/2958).
+Status: *Not available yet in homebrew-science*. Check the status of [pull request](https://github.com/Homebrew/homebrew-science/pull/2958).
 
     $ brew install moose 
 
 #### Using macports
 
-Status: *Not available in macports*. See the status of [ticket 49556)[https://trac.macports.org/ticket/49557].
+Status: *Not available yet in macports*. See the status of [ticket 49556)[https://trac.macports.org/ticket/49557].
 
     $ sudo port install moose
 
