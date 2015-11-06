@@ -34,7 +34,7 @@ Once the repositories are added, you can install `moose-python` and `moose-gui` 
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-Download [dmg installer](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2-beta.1/moose-3.0.2.dmg). [*Under construction*, issue #181]
+Download [dmg installer](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2-beta.1/moose-3.0.2.dmg). [*Under construction*, issue [#181](BhallaLab/moose/issues/181)]
 
 MOOSE will be available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
 NOTE: _We are in process of making moose available via macports and homebrew._ 
