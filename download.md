@@ -6,10 +6,10 @@
 | Ubuntu - 12.04   | 32 bit         | [3.0.2-12][python-12.04-32] | [3.0.2-12][gui-12.04-32] | Not available |
 | Ubuntu - 14.04   | 64 bit         | [3.0.2-12][python-14.04-64] | [3.0.2-12][gui-14.04-64] | [0.5.0-3][moogli-14.04-64] |
 | Ubuntu - 14.04   | 32 bit         | [3.0.2-12][python-14.04-32] | [3.0.2-12][gui-14.04-32] | [0.5.0-3][moogli-14.04-32] |
-| Ubuntu - 14.10   | 64 bit         | [3.0.2-12][python-14.10-64] | [3.0.2-12][gui-14.10-64] | [0.5.0-3][moogli-14.10-64] |
-| Ubuntu - 14.10   | 32 bit         | [3.0.2-12][python-14.10-32] | [3.0.2-12][gui-14.10-32] | [0.5.0-3][moogli-14.10-32] |
 | Ubuntu - 15.04   | 64 bit         | [3.0.2-12][python-15.04-64] | [3.0.2-12][gui-15.04-64] | [0.5.0-3][moogli-15.04-64] |
 | Ubuntu - 15.04   | 32 bit         | [3.0.2-12][python-15.04-32] | [3.0.2-12][gui-15.04-32] | [0.5.0-3][moogli-15.04-32] |
+| Ubuntu - 15.10   | 64 bit         | [3.0.2-12][python-15.10-64] | [3.0.2-12][gui-15.10-64] | [0.5.0-3][moogli-15.10-64] |
+| Ubuntu - 15.10   | 32 bit         | [3.0.2-12][python-15.10-32] | [3.0.2-12][gui-15.10-32] | [0.5.0-3][moogli-15.10-32] |
 | Ubuntu - 16.04   | 64 bit         | [3.0.2-12][python-16.04-64] | [3.0.2-12][gui-16.04-64] | [0.5.0-3][moogli-16.04-64] |
 | Ubuntu - 16.04   | 32 bit         | [3.0.2-12][python-16.04-32] | [3.0.2-12][gui-16.04-32] | [0.5.0-3][moogli-16.04-32] |
 
@@ -18,10 +18,10 @@
 [python-12.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb
 [python-14.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_amd64.deb
 [python-14.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.04.1_i386.deb
-[python-14.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.10.1_amd64.deb
-[python-14.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu14.10.1_i386.deb
 [python-15.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.04.1_amd64.deb
 [python-15.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.04.1_i386.deb
+[python-15.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_amd64.deb
+[python-15.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu15.10.1_i386.deb
 [python-16.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_amd64.deb
 [python-16.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-python_3.0.2-12%7E6%7Eubuntu16.04.1_i386.deb
 
@@ -29,8 +29,8 @@
 [gui-12.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu12.04.1_i386.deb
 [gui-14.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.04.1_amd64.deb
 [gui-14.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.04.1_i386.deb
-[gui-14.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.10.1_amd64.deb
-[gui-14.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu14.10.1_i386.deb
+[gui-15.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.10.1_amd64.deb
+[gui-15.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.10.1_i386.deb
 [gui-15.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.04.1_amd64.deb
 [gui-15.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu15.04.1_i386.deb
 [gui-16.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moose-gui_3.0.2-12%7E6%7Eubuntu16.04.1_amd64.deb
@@ -40,10 +40,10 @@
 [moogli-12.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu12.04.1_i386.deb
 [moogli-14.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu14.04.1_amd64.deb
 [moogli-14.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu14.04.1_i386.deb
-[moogli-14.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu14.10.1_amd64.deb
-[moogli-14.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu14.10.1_i386.deb
 [moogli-15.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu15.04.1_amd64.deb
 [moogli-15.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu15.04.1_i386.deb
+[moogli-15.10-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu15.10.1_amd64.deb
+[moogli-15.10-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu15.10.1_i386.deb
 [moogli-16.04-64]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu16.04.1_amd64.deb
 [moogli-16.04-32]: https://launchpad.net/~bhallalab/+archive/ubuntu/moose/+files/moogli_0.5.0-3%7E54%7Eubuntu16.04.1_i386.deb
 
