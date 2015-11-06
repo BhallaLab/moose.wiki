@@ -38,7 +38,7 @@ See our [[Troubleshooting]] page.
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-Download [dmg installer](https://github.com/BhallaLab/moose/releases). [*Under construction*, issue [#181](BhallaLab/moose/issues/181)]
+Download [dmg installer](https://github.com/BhallaLab/moose/releases). [*Under construction*, issue [#181](/BhallaLab/moose/issues/181)]
 
 *You should have XCode installed on your MacOSX*. Double click on the DMG to
 mount it. Open it, and double click on `Moose.app` to launch GUI. It should also
