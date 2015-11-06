@@ -2,9 +2,10 @@
 
 ### 1. ImportError: No module named moose
 
-- Check that MOOSE dmg file you have downloaded is mounted. If not, double click
-on it. Double click on `Moose.app` inside it. This will setup `PYTHONPATH` and
-launch the gui. Close the gui if you don't need it.  
+- Make sure that moose dmg file you have downloaded is mounted. If not, double
+click on it, and click on `Moose.app` inside it. This will setup `PYTHONPATH`
+and launch the gui. Close the gui if you don't need it. If GUI launches, everything 
+is fine (except for bugs ofcourse :p)
 
 - Open terminal and execute `python -c "import moose"`. If you see the same
 error again, check your `PYTHONPATH`. 
