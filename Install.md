@@ -23,6 +23,8 @@ Optionally,
 To launch gui,
     $ moosegui
 
+See our [[Troubleshooting]] page.
+
 ### Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (RPM packages)
     
 See the instructions on Open Build Service page
@@ -32,22 +34,35 @@ Once the repositories are added, you can install `moose-python` and `moose-gui` 
 
     $ sudo yum install moose-python moose-gui
 
+See our [[Troubleshooting]] page.
+
 ### MacOSX (10.9, 10.0, and 10.11)
 
-Download [dmg installer](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2-beta.1/moose-3.0.2.dmg). [*Under construction*, issue [#181](BhallaLab/moose/issues/181)]
+Download [dmg installer](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2-beta.1). [*Under construction*, issue [#181](BhallaLab/moose/issues/181)]
+
+*You should have XCode installed on your MacOSX*. Double click on the DMG to
+mount it. Open it, and double click on `Moose.app` to launch GUI. It should also
+set `PYTHONPATH` on your system. After that, you should be able to `import
+moose` inside `python`.
+
+See our [[Troubleshooting]] page.
+
 
 MOOSE will be available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
+
 NOTE: _We are in process of making moose available via macports and homebrew._ 
 
 #### Using brew 
 
-Status: *Not available yet in homebrew-science*. Check the status of [pull request](https://github.com/Homebrew/homebrew-science/pull/2958).
+Status: *Not yet available in homebrew*. Check the status of [pull request](https://github.com/Homebrew/homebrew-science/pull/2958).
 
 
     $ brew install moose 
 
+
 #### Using macports
 
-Status: *Not available yet in macports*. See the status of [ticket 49556)[https://trac.macports.org/ticket/49557].
+Status: *Not yet available in macports*. See the status of [ticket 49556)[https://trac.macports.org/ticket/49557].
+
 
     $ sudo port install moose
