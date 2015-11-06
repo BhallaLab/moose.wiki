@@ -88,5 +88,4 @@ You need to go to the submodule repositories (these are
 there. Each of them have their own installation script.
 
 There is another repisitory [moose-full](https://github.com/BhallaLab/moose-full). 
-We use it to build packages; it is usually behind the main repository. If you are happy
-with this, than use it to download the souce code, either with `git` or [Download Zip](https://github.com/BhallaLab/moose-full/archive/master.zip).
+which we use to build packages. This is often behind the main repository. You can also use it to download the souce code, either with `git` or [Download Zip](https://github.com/BhallaLab/moose-full/archive/master.zip). The installation scripts here are different than the main repositories. Unless you are comfortable with `cmake` system, this is not a good idea. 
