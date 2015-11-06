@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Downloads|Download]]
 - [[Installation|Install]]
+- [[Troubleshooting]]
