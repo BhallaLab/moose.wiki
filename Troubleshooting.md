@@ -1,6 +1,6 @@
 # On MacOSX
 
-### ImportError: No module named moose
+### 1. ImportError: No module named moose
 
 - Check that MOOSE dmg file you have downloaded is mounted. If not, double click
 on it. Double click on `Moose.app` inside it. This will setup `PYTHONPATH` and
@@ -18,4 +18,4 @@ PYTHONPATH=/Volumes/moose_3.0.2/lib/python2.7/site-packages/moose:$PYTHONPATH`.
 with Moose. 
     $ /Volumes/moose_3.0.2/bin/python -c 'import moose'
 
-If this works, great! Else we are in trouble.
+If this works, great! Else we are in trouble. Please report it on https://github.com/BhallaLab/moose/issues 
