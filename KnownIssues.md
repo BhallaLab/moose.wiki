@@ -1,0 +1,1 @@
+1. On MacOSX, plotting is slow 
