@@ -20,7 +20,8 @@ Optionally,
     >>> import moose
     >>> import moogli
 
-To launch gui,
+To launch guy,
+
     $ moosegui
 
 See our [[Troubleshooting]] page.
