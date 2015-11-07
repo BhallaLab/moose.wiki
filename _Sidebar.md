@@ -2,3 +2,4 @@
 - [[Downloads|Download]]
 - [[Installation|Install]]
 - [[Troubleshooting]]
+- [[Known issues|KnownIssues]]
