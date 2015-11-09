@@ -39,7 +39,8 @@ See our [[Troubleshooting]] page.
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-Download [dmg file](https://github.com/BhallaLab/moose/releases).[Known issues](https://github.com/BhallaLab/moose/labels/MacOSX)
+[Download dmg file](https://github.com/BhallaLab/moose/releases).
+[*Known issues on MacOSX*](https://github.com/BhallaLab/moose/labels/MacOSX)
 
 *You should have XCode installed on your MacOSX*. Double click on the DMG to
 mount it. Open it, and double click on `Moose.app` to launch GUI. It should also
