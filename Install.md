@@ -39,16 +39,20 @@ See our [[Troubleshooting]] page.
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-[Download dmg file](https://github.com/BhallaLab/moose/releases).
+MOOSE is well tested on Linux, if possible use Linux (Ubuntu/Fedora). We are currently 
+testing MOOSE on MacOS. Consider it as _alpha_ release.
+
+[Download](https://github.com/BhallaLab/moose/releases) disk image and double
+click to mount it. Open it, and double click on `moosegui` to launch GUI.
+Launcher `moosegui` should also set `PYTHONPATH` on your system. After that, you
+should be able to `import moose` inside `python`.
+
+[Download image file](https://github.com/BhallaLab/moose/releases).
+
+Please have a look at the following issues.
 [*Known issues on MacOSX*](https://github.com/BhallaLab/moose/labels/MacOSX)
 
-*You should have XCode installed on your MacOSX*. Double click on the DMG to
-mount it. Open it, and double click on `Moose.app` to launch GUI. It should also
-set `PYTHONPATH` on your system. After that, you should be able to `import
-moose` inside `python`.
-
-See our [[Troubleshooting]] page.
-
+Also see our [[Troubleshooting]] page.
 
 MOOSE will be available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
 
