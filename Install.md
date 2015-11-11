@@ -1,17 +1,20 @@
 ## Linux 
 
-We recommend that you use package manager to install MOOSE. You can also [[download packages|download]].
+Please you package manager if you can to install MOOSE. You can also [[download packages|download]].
 
 ### Ubuntu/Debian (deb packages)
 
-In terminal,
+MOOSE has a ppa on launchpad `ppa:bhallalab/moose`. Add this ppa to [your package manager](http://askubuntu.com/questions/217179/how-to-add-ppa-repositories). Or alternatively, in terminal:
 
     $ sudo -E add-apt-repository ppa:bhallalab/moose
     $ sudo apt-get update
     $ sudo apt-get install moose-python moose-gui
 
-Optionally,
+The __3-d viewer__ moogli is also available from the same ppa:
+ 
     $ sudo apt-get install moogli
+
+After successful installation, you should be able to `import moose` and `import moogli` in your `python` shell.
 
     $ python
     Python 2.7.6 (default, Jun 22 2015, 17:58:13) 
@@ -20,18 +23,18 @@ Optionally,
     >>> import moose
     >>> import moogli
 
-To launch the moose GUI:
+To launch the moose GUI,
 
     $ moosegui
 
-See our [[Troubleshooting]] page.
+Check [[Troubleshooting]] page.
 
 ### Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (RPM packages)
     
-See the instructions on Open Build Service page
+See the instructions on our Open Build Service page
 [here](https://software.opensuse.org/download.html?project=home:moose&package=moose) on how to add repository to your package manager. Package `moogli` may not be available on many of these distributions for unavailability of its dependencies (list of which is huge). 
 
-Once the repositories are added, you can install `moose-python` and `moose-gui` package using `yum`.
+Once the repositories are added, you can install `moose-python` and `moose-gui` packages using `yum`.
 
     $ sudo yum install moose-python moose-gui
 
@@ -39,8 +42,7 @@ See our [[Troubleshooting]] page.
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-MOOSE is well tested on Linux, if possible use Linux (Ubuntu/Fedora). We are currently 
-testing MOOSE on MacOS. Consider it as _alpha_ release.
+MOOSE is not so well tested on Linux, if possible use Linux (Ubuntu/Fedora). We have a alpha release for MacOSX.
 
 [Download](https://github.com/BhallaLab/moose/releases) disk image and double
 click to mount it. Open it, and double click on `moosegui` to launch GUI.
@@ -53,6 +55,8 @@ Please have a look at the following issues.
 [*Known issues on MacOSX*](https://github.com/BhallaLab/moose/labels/MacOSX)
 
 Also see our [[Troubleshooting]] page.
+
+__TODO/IN PROGRESS__
 
 MOOSE will be available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
 
