@@ -4,7 +4,7 @@ Please you package manager if you can to install MOOSE. You can also [[download 
 
 ### Ubuntu/Debian (deb packages)
 
-MOOSE has a ppa on launchpad `ppa:bhallalab/moose`. Add this ppa to [your package manager](http://askubuntu.com/questions/217179/how-to-add-ppa-repositories). Or alternatively, in terminal:
+MOOSE has a ppa on launchpad `ppa:bhallalab/moose`. Add this ppa to your package manager ([What are PPAs and how to use them](http://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them)). Or alternatively, in terminal:
 
     $ sudo -E add-apt-repository ppa:bhallalab/moose
     $ sudo apt-get update
