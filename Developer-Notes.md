@@ -11,4 +11,4 @@ can be used to update the subtree and remote repositories respectively.
 
 This repository (i.e. `moose-packages`) is imported on [launchapd](https://launchpad.net/moose/trunk) and packages are build whenever there is a update to this repository. This repository is also used on [Open Build Service](https://software.opensuse.org/download.html?project=home%3Amoose&package=moose) 
 
-[[Create DMG image]]
+## [[Create DMG image]]
