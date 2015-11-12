@@ -24,6 +24,12 @@ Get it from apple site.
 
 ### Install cmake
 
-Usual method.
+Usual method. __Success__
 
 ### Install moose-full
+
+Usual method. __Success__
+
+### Install qt4, openscenegraph, and pyqt4
+
+Usual method. __Success__. See the script in `packaging_scripts` folder for version information: `pyqt-4.11.4`, `sip-4.17` and `openscenegraph-3.2.3`.
