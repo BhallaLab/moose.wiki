@@ -42,8 +42,6 @@ See our [[Troubleshooting]] page.
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-MOOSE is not so well tested on Linux, if possible use Linux (Ubuntu/Fedora). We have a alpha release for MacOSX.
-
 [Download](https://github.com/BhallaLab/moose/releases) disk image and double
 click to mount it. Open it, and double click on `moosegui` to launch GUI.
 Launcher `moosegui` should also set `PYTHONPATH` on your system. After that, you
