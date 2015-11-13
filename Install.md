@@ -42,10 +42,9 @@ See our [[Troubleshooting]] page.
 
 ### MacOSX (10.9, 10.0, and 10.11)
 
-[Download](https://github.com/BhallaLab/moose/releases) disk image and double
-click to mount it. Open it, and double click on `moosegui` to launch GUI.
-Launcher `moosegui` should also set `PYTHONPATH` on your system. After that, you
-should be able to `import moose` inside `python`.
+[Download the dmg file](https://github.com/BhallaLab/moose/releases). Double
+click to mount it. Open the folder `Moose_3.0.2`, and double click on `moosegui` to launch the GUI.
+Launcher `moosegui` also sets `PYTHONPATH` on your system ( by appending it to `~/.bash_profile`). After that, you should be able to `import moose` inside `python`.
 
 [Download image file](https://github.com/BhallaLab/moose/releases).
 
