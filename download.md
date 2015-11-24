@@ -1,6 +1,6 @@
 # DEB/RPM packages
 
-Please select the appropriate distribution from our repository [http://download.opensuse.org/repositories/home:/moose/](http://download.opensuse.org/repositories/home:/moose/)
+Please select the appropriate distribution from our repository [http://download.opensuse.org/repositories/home:/moose/](http://download.opensuse.org/repositories/home:/moose/). Package `moogli` may not be available for some distributions.
 
 # Source code
 
