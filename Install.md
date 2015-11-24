@@ -1,8 +1,8 @@
-## Linux 
+# Linux 
 
-Please you package manager if you can to install MOOSE. You can also [[download packages|download]].
+We recommend to use your package-manager to install MOOSE. Package manager takes care of dependencies. You can also [[download packages|download]].
 
-### Ubuntu/Debian (deb packages)
+## Ubuntu
 
 MOOSE has a ppa on launchpad `ppa:bhallalab/moose`. Add this ppa to your package manager ([What are PPAs and how to use them](http://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them)). Or alternatively, in terminal:
 
@@ -27,10 +27,14 @@ To launch the moose GUI,
 
     $ moosegui
 
-Check [[Troubleshooting]] page.
+## Debian/Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (RPM packages)
 
-### Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (RPM packages)
-    
+| Package | URL |
+|---------|------|
+| MOOSE |    https://software.opensuse.org/download.html?project=home:moose&package=moose |
+| moogli |   https://software.opensuse.org/download.html?project=home:moose&package=moogli |
+
+
 See the instructions on our Open Build Service page
 [here](https://software.opensuse.org/download.html?project=home:moose&package=moose) on how to add repository to your package manager. Package `moogli` may not be available on many of these distributions for unavailability of its dependencies (list of which is huge). 
 
