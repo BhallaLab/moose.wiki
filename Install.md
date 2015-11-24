@@ -31,20 +31,10 @@ To launch the moose GUI,
 
 | Package | URL |
 |---------|------|
-| MOOSE |    https://software.opensuse.org/download.html?project=home:moose&package=moose |
-| moogli |   https://software.opensuse.org/download.html?project=home:moose&package=moogli |
+| MOOSE |    [Download page](https://software.opensuse.org/download.html?project=home:moose&package=moose) |
+| moogli |   [Download page](https://software.opensuse.org/download.html?project=home:moose&package=moogli) |
 
-
-See the instructions on our Open Build Service page
-[here](https://software.opensuse.org/download.html?project=home:moose&package=moose) on how to add repository to your package manager. Package `moogli` may not be available on many of these distributions for unavailability of its dependencies (list of which is huge). 
-
-Once the repositories are added, you can install `moose-python` and `moose-gui` packages using `yum`.
-
-    $ sudo yum install moose-python moose-gui
-
-See our [[Troubleshooting]] page.
-
-### MacOSX (10.9, 10.0, and 10.11)
+## MacOSX (10.9, 10.0, and 10.11)
 
 [Download the dmg file](https://github.com/BhallaLab/moose/releases). Double
 click to mount it. Open the folder `Moose_3.0.2`, and double click on `moosegui` to launch the GUI.
