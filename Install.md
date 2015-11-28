@@ -2,32 +2,7 @@
 
 We recommend to use your package-manager to install MOOSE. Package manager takes care of dependencies. You can also [[download packages|download]].
 
-## Ubuntu
-
-MOOSE has a ppa on launchpad `ppa:bhallalab/moose`. Add this ppa to your package manager ([What are PPAs and how to use them](http://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them)). Or alternatively, in terminal:
-
-    $ sudo -E add-apt-repository ppa:bhallalab/moose
-    $ sudo apt-get update
-    $ sudo apt-get install moose-python moose-gui
-
-The __3-d viewer__ moogli is also available from the same ppa:
- 
-    $ sudo apt-get install moogli
-
-After successful installation, you should be able to `import moose` and `import moogli` in your `python` shell.
-
-    $ python
-    Python 2.7.6 (default, Jun 22 2015, 17:58:13) 
-    [GCC 4.8.2] on linux2
-    Type "help", "copyright", "credits" or "license" for more information.
-    >>> import moose
-    >>> import moogli
-
-To launch the moose GUI,
-
-    $ moosegui
-
-## Debian/Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE  (RPM packages)
+## Linux (Ubuntu/Debian/Fedora/CentOS/OpenSuse/RHEL/Scientific Linux/SLE)  packages
 
 | Package | URL |
 |---------|------|
@@ -67,3 +42,28 @@ Status: *Not yet available in macports*. See the status of [ticket 49556)[https:
 
 
     $ sudo port install moose
+
+## Launchpad PPA 
+
+MOOSE has a ppa on launchpad `ppa:bhallalab/moose` for nightly builds. Add this ppa to your package manager ([What are PPAs and how to use them](http://askubuntu.com/questions/4983/what-are-ppas-and-how-do-i-use-them)). Or alternatively, in terminal:
+
+    $ sudo -E add-apt-repository ppa:bhallalab/moose
+    $ sudo apt-get update
+    $ sudo apt-get install moose-python moose-gui
+
+The __3-d viewer__ moogli is also available from the same ppa:
+ 
+    $ sudo apt-get install moogli
+
+After successful installation, you should be able to `import moose` and `import moogli` in your `python` shell.
+
+    $ python
+    Python 2.7.6 (default, Jun 22 2015, 17:58:13) 
+    [GCC 4.8.2] on linux2
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>> import moose
+    >>> import moogli
+
+To launch the moose GUI,
+
+    $ moosegui
