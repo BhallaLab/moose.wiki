@@ -1,10 +1,3 @@
-# Installing using packages
-
-These are stable releases of MOOSE simulator. For regular users, it is
-recommended that you follow next section __Installing from repositories__ (for
-easier updates and bug-fixes).
-[Get packages](http://moose.ncbs.res.in/content/view/35/70/)
-
 # Installing from repositories
 
 For regular MOOSErs, we recommend our repositories at [Open Build Service](https://build.opensuse.org/package/show/home:moose/moose). Visit [this page](https://software.opensuse.org/download.html?project=home:moose&package=moose) and follow the instructions there. 
