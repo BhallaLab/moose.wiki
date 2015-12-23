@@ -6,7 +6,7 @@ These are stable releases of MOOSE simulator. For regular users, it is recommend
 |---| ---------|----- |----|
 | Debian/Ubuntu  | [Deb](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_amd64.deb) | [Deb](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_i386.deb) | |
 | Fedora/CentOS | | | |
-|---|----|----|-----|
+|MacOSX| [dmg](https://github.com/BhallaLab/moose/releases/download/ghevar_3.0.2/Moose_3.0.2_OSX.dmg) | NA |-----|
 
 
 1. [[How to install|install]]
