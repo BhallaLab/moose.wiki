@@ -4,18 +4,39 @@ These are stable releases of MOOSE simulator. For regular users, it is recommend
 
 | OS | 64-bit  | 32-bit | remark |
 |---| ---------|----- |----|
-| debian/ubuntu  | [deb](https://github.com/bhallalab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_amd64.deb) | [deb](https://github.com/bhallalab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_i386.deb) | |
-| fedora/centos | | | |
-|macosx| [dmg](https://github.com/bhallalab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_osx.dmg) | na |-----|
+| Debian/Ubuntu  | [deb](https://github.com/bhallalab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_amd64.deb) | [deb](https://github.com/bhallalab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_i386.deb) | |
+| Fedora/Centos | | | |
+|MacOSX| [dmg](https://github.com/bhallalab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_osx.dmg) | na |-----|
 
 # MOOSE Repositories
-We recommend regular users to utilize our repositories at [Open Build Service](https://build.opensuse.org/package/show/home:moose/moose). Use following packages to install the repositories to your system. 
 
-| Package manager | Repository package |
-|---| ---------|----- |----|
-| apt  | [deb](http://download.opensuse.org/repositories/home:/moose/Debian_8.0/i386/moose-meta_1.0.0_i386.deb)| 
-| yum | [rpm](http://download.opensuse.org/repositories/home:/moose/Fedora_23/noarch/moose-meta-1.0.0-1.1.noarch.rpm) |
-| zypper |  |
+For regular MOOSErs, we recommend our repositories at [Open Build Service](https://build.opensuse.org/package/show/home:moose/moose). Visit [this page](https://software.opensuse.org/download.html?project=home:moose&package=moose) and follow the instructions there. 
 
-1. [[How to install|install]]
-2. [User manual](http://moose-corope.readthedocs.org/en/latest/) 
+In our repositories `MOOSE` and `moogli` are separate packages. You need to install both of them.
+    
+On Debian/Ubuntu
+    $ sudo apt-get install moose moogli
+
+On Fedora/CentOS/RHEL/ScientificLinux
+    $ sudo yum install moose moogli
+
+On OpenSUSE/SLE
+    $ sudo zypper install moose moogli
+
+## Only python bindings (for servers/clusters)
+
+In addition to above packages, we also have trimmed down package for
+servers/clusters: `moose-python`. This package only provides python scripting
+interface and have minimal dependenceis. To install it:
+
+    $ sudo apt-get install moose-python
+    $ sudo yum install moose-python
+    $ sudo zypper install moose-python
+
+Note that this will replace `moose`. You can also install `moose-gui` with `moose-python` to have full `moose` installation.
+
+# User manual
+
+You can find online documentation
+[here](http://moose-corope.readthedocs.org/en/latest/)  as well as at [moose
+website](http://moose.ncbs.res.in).
