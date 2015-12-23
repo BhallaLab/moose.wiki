@@ -2,15 +2,18 @@
 
 For regular MOOSErs, we recommend our repositories at [Open Build Service](https://build.opensuse.org/package/show/home:moose/moose). Visit [this page](https://software.opensuse.org/download.html?project=home:moose&package=moose) and follow the instructions there. 
 
-In our repositories `MOOSE` and `moogli` are separate packages. You need to install both of them.
+In our repositories `moose` and `moogli` are separate packages. You need to install `moogli` if you wish to use 3-d visualizer. Some demo/examples/snippets requires `moogli` to be installed. We recommend that you install both of them.
     
 On Debian/Ubuntu
+
     $ sudo apt-get install moose moogli
 
 On Fedora/CentOS/RHEL/ScientificLinux
+
     $ sudo yum install moose moogli
 
 On OpenSUSE/SLE
+
     $ sudo zypper install moose moogli
 
 ## Only python bindings (for servers/clusters)
