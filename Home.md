@@ -1,4 +1,6 @@
-# Installing from repositories
+# Linux
+
+## Installing from repositories
 
 For regular MOOSErs, we recommend our repositories at [Open Build Service](https://build.opensuse.org/package/show/home:moose/moose). Visit [this page](https://software.opensuse.org/download.html?project=home:moose&package=moose) and follow the instructions there. 
 
@@ -16,7 +18,7 @@ On OpenSUSE/SLE
 
     $ sudo zypper install moose moogli
 
-## Only python bindings (for servers/clusters)
+### Only python bindings (for servers/clusters)
 
 In addition to above packages, we also have trimmed down package for
 servers/clusters: `moose-python`. This package only provides python scripting
@@ -28,8 +30,30 @@ interface and have minimal dependenceis. To install it:
 
 Note that this will replace `moose`. You can also install `moose-gui` with `moose-python` to have full `moose` installation.
 
-# User manual
 
-You can find online documentation
-[here](http://moose-corope.readthedocs.org/en/latest/)  as well as at [moose
-website](http://moose.ncbs.res.in).
+## MacOSX (10.9, 10.0, and 10.11)
+
+[Download the dmg file](https://github.com/BhallaLab/moose/releases). Double
+click to mount it. Open the folder `Moose_3.0.2`, and double click on `moosegui` to launch the GUI.
+Launcher `moosegui` also sets `PYTHONPATH` on your system ( by appending it to `~/.bash_profile`). After that, you should be able to `import moose` inside `python`.
+
+Please have a look at the following issues.
+[*Known issues on MacOSX*](https://github.com/BhallaLab/moose/labels/MacOSX)
+
+Also see our [[Troubleshooting]] page.
+
+MOOSE will be available via [homebrew](https://brew.sh) and [macports](https://www.macports.org). 
+
+#### Using brew 
+
+Status: *Not yet available in homebrew*. Check the status of [pull request](https://github.com/Homebrew/homebrew-science/pull/2958).
+
+    $ brew install moose 
+
+
+#### Using macports
+
+Status: *Not yet available in macports*. See the status of [ticket 49556)[https://trac.macports.org/ticket/49557].
+
+
+    $ sudo port install moose
