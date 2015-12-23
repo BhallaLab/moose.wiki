@@ -22,7 +22,7 @@ On OpenSUSE/SLE
 
 In addition to above packages, we also have trimmed down package for
 servers/clusters: `moose-python`. This package only provides python scripting
-interface and have minimal dependenceis. To install it:
+interface and has fewer dependenceis. To install it:
 
     $ sudo apt-get install moose-python
     $ sudo yum install moose-python
@@ -57,3 +57,22 @@ Status: *Not yet available in macports*. See the status of [ticket 49556)[https:
 
 
     $ sudo port install moose
+
+# Building from source code 
+
+Make sure that you have installed the [[dependencies]].
+
+- Fetch the code 
+
+    $ git clone https://github.com/BhallaLab/moose
+    $ cd moose
+    $ git submodule init 
+    $ git submodule update
+
+- Use cmake to build/install
+
+    $ cmake .
+    $ make 
+    $ sudo make install
+
+Thats all. If run into troubles, let us know.
