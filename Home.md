@@ -1,6 +1,6 @@
-# MOOSE Packages
+# Installing using packages
 
-These are stable releases of MOOSE simulator. For regular users, it is recommended that you use next step to install moose (for easier updates and bug-fixes)
+These are stable releases of MOOSE simulator. For regular users, it is recommended that you follow next section __Installing from repositories__ to install moose (for easier updates and bug-fixes)
 
 | OS | 64-bit  | 32-bit | remark |
 |---| ---------|----- |----|
@@ -8,7 +8,7 @@ These are stable releases of MOOSE simulator. For regular users, it is recommend
 | Fedora/Centos | | | |
 |MacOSX| [dmg](https://github.com/bhallalab/moose/releases/download/ghevar_3.0.2/moose_3.0.2_osx.dmg) | na |-----|
 
-# MOOSE Repositories
+# Installing from repositories
 
 For regular MOOSErs, we recommend our repositories at [Open Build Service](https://build.opensuse.org/package/show/home:moose/moose). Visit [this page](https://software.opensuse.org/download.html?project=home:moose&package=moose) and follow the instructions there. 
 
