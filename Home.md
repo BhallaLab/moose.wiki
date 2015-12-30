@@ -64,15 +64,18 @@ Make sure that you have installed the [[dependencies]].
 
 - Fetch the code 
 
-    $ git clone https://github.com/BhallaLab/moose
-    $ cd moose
-    $ git submodule init 
-    $ git submodule update
+~~~~
+$ git clone https://github.com/BhallaLab/moose
+$ cd moose
+$ git submodule init 
+$ git submodule update
+~~~~
 
 - Use cmake to build/install
-
-    $ cmake .
-    $ make 
-    $ sudo make install
+~~~~
+$ cmake .
+$ make 
+$ sudo make install
+~~~~
 
 Thats all. If run into troubles, let us know.
