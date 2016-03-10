@@ -76,7 +76,7 @@ To enable SBML support, download libSBML-5.9.0 from [here](https://sourceforge.n
 ~~~~
 $ cd /path/to/libSBML-5.9.0
 $ ./configure --with-libxml --with-zlib 
-$ make and sudo make install
+$ make && sudo make install
 ~~~~
 
 - Use cmake to build/install
