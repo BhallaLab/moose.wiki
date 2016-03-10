@@ -71,6 +71,14 @@ $ git submodule init
 $ git submodule update
 ~~~~
 
+To enable SBML support, download libSBML-5.9.0 from [here](https://sourceforge.net/projects/sbml/files/libsbml/5.9.0/stable/libSBML-5.9.0-core-src.zip/download). Unzip the code to a folder e.g. `libSBML-5.9.0`. 
+
+~~~~
+$ cd /path/to/libSBML-5.9.0
+$ ./configure --with-libxml --with-zlib 
+$ make and sudo make install
+~~~~
+
 - Use cmake to build/install
 ~~~~
 $ cmake .
