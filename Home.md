@@ -1,3 +1,4 @@
+__These pages are outdated. The updated documentation is [here](https://moose.readthedocs.io/en/latest/)__
 # Linux
 
 ## Installing from repositories
